@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>list</title>
+</head>
+<body>
+    <h1>coffe</h1>
+    <ol type="I">
+        coffe making
+        <li>milk</li>
+        <li>coffe powder</li>
+        <li>gas</li>
+        <li>coffe cup</li>
+    </ol>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>list</title>
+</head>
+<body>
+    <h3>veg market</h3>
+    <ul type="circle">
+        vegitables
+        <li>tomato</li>
+        <li>cali</li>
+        <li>carrot</li>
+        <li>beatroot</li>
+    </ul>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+   <title>HTML List</title>
+</head>
+<body>
+   <h2>Example of HTML List</h2>
+   <ol>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Java</li>
+      <li>JavaFX</li>
+   </ol>
+</body>
+</html>
